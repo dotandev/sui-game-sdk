@@ -96,11 +96,11 @@ Game engine integration for Godot developers.
 ### Starter Features
 
 All starters include:
-- ✅ Sample "Sui Quest" game (Mint Hero, Slay Boar, Level Up)
-- ✅ Move smart contract (`hero.move`)
-- ✅ Deployment scripts
-- ✅ Comprehensive README
-- ✅ SDK integration examples
+-  Sample "Sui Quest" game (Mint Hero, Slay Boar, Level Up)
+-  Move smart contract (`hero.move`)
+-  Deployment scripts
+-  Comprehensive README
+-  SDK integration examples
 
 ### How Starters Use the SDK
 
