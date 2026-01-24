@@ -1,0 +1,46 @@
+{
+  "name": "sui-game-sdk",
+  "version": "0.0.1",
+  "description": "The ultimate SDK for building games on SUI. Session Keys, Spawning, & Sync.",
+  "main": "dist/index.js",
+  "bin": {
+    "sui-game-sdk": "./dist/bin/cli.js"
+  },
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "starter",
+    "starters",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "sui",
+    "game",
+    "sdk",
+    "move",
+    "blockchain",
+    "gaming"
+  ],
+  "author": "dotandev",
+  "license": "MIT",
+  "dependencies": {
+    "@mysten/bcs": "^1.1.0",
+    "@mysten/sui": "^1.21.1",
+    "commander": "^14.0.2",
+    "fs-extra": "^11.3.3",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.10.7",
+    "@types/prompts": "^2.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.4"
+  }
+}

@@ -1,0 +1,30 @@
+{
+    "name": "sui-quest-nextjs",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "deploy": "ts-node --esm scripts/deploy.ts"
+    },
+    "dependencies": {
+        "@mysten/sui": "^1.21.1",
+        "react": "^18",
+        "react-dom": "^18",
+        "next": "14.2.0"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "autoprefixer": "^10.0.1",
+        "postcss": "^8",
+        "tailwindcss": "^3.4.1",
+        "ts-node": "^10.9.2",
+        "sui-game-sdk": "^0.0.1"
+    }
+}
